@@ -1,16 +1,5 @@
 # Контрольная работа №3 (FastAPI)
 
-Решения выполнены по заданиям из КР3. Для каждого задания сделан отдельный файл:
-
-- `task6_1.py`
-- `task6_2.py`
-- `task6_3.py`
-- `task6_4.py`
-- `task6_5.py`
-- `task7_1.py`
-- `task8_1/` (`database.py`, `create_users_table.py`, `main.py`)
-- `task8_2.py`
-
 ## Установка
 
 ```bash
